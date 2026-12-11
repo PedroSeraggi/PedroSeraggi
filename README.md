@@ -1,12 +1,17 @@
 <h1 align="center">Pedro Seraggi</h1>
 
 <p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3200&pause=900&color=58A6FF&center=true&vCenter=true&width=560&lines=Desenvolvedor+full-stack;Python+%C2%B7+Flask+%C2%B7+Java+%C2%B7+JavaScript;Automa%C3%A7%C3%A3o+e+agentes+de+IA;Do+banco+de+dados+ao+deploy" alt="Desenvolvedor full-stack">
+</p>
+
+<p align="center">
   Desenvolvedor full-stack · Análise e Desenvolvimento de Sistemas na FATEC São José dos Campos
 </p>
 
 <p align="center">
+  <a href="https://pedro.seraggi.com/"><img src="https://img.shields.io/badge/Portf%C3%B3lio-111111?style=flat-square&logo=googlechrome&logoColor=white" alt="Portfólio"></a>
   <a href="https://www.linkedin.com/in/pedro-seraggi-5b7491163/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="mailto:pedroseraggi09@gmail.com"><img src="https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
+  <a href="mailto:pedrofseraggi@gmail.com"><img src="https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=gmail&logoColor=white" alt="E-mail"></a>
 </p>
 
 ---
@@ -23,10 +28,9 @@ Flask, SQLite, Docker e deploy em VPS. [plantao.seraggi.com.br](https://plantao.
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
-| [Orquestra](https://github.com/PedroSeraggi/Orquestra) | — | Python |
-| [Mesa](https://github.com/PedroSeraggi/Mesa) | Mesa digital para partidas de Commander | HTML, JavaScript |
-| [Tracker-achivements](https://github.com/PedroSeraggi/Tracker-achivements) | — | JavaScript |
-| [To-do List com SAPUI5](https://github.com/PedroSeraggi/To-do-List-com-SAP-UI5) | Gerenciador de tarefas seguindo o SAP Fiori | SAPUI5, JavaScript |
+| [Orquestra](https://github.com/PedroSeraggi/Orquestra) | Monte equipes de agentes de IA num fluxograma visual: um diretor planeja, executores trabalham e um juiz avalia até atingir a meta | Python, Claude Code |
+| [Mesa](https://github.com/PedroSeraggi/Mesa) | Mesa de Commander (Magic) com as regras do XMage, com instalador para Windows, partidas online e bots | Python, Java, HTML |
+| [Steam Trophy Tracker](https://github.com/PedroSeraggi/Tracker-achivements) | Acompanhe suas conquistas da Steam com login oficial via Steam OpenID | Node.js, JavaScript |
 
 ### Tecnologias
 
@@ -48,3 +52,12 @@ Projetos integradores semestrais desenvolvidos em equipe com empresas parceiras:
 [Greenneat](https://github.com/PedroSeraggi/Greenneat-API) ·
 [Visiona](https://github.com/PedroSeraggi/Visiona) ·
 [TrackCash](https://github.com/PedroSeraggi/Projeto_API_TrackCash)
+
+---
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/PedroSeraggi/PedroSeraggi/output/snake-dark.svg">
+    <img alt="Contribuições" src="https://raw.githubusercontent.com/PedroSeraggi/PedroSeraggi/output/snake.svg">
+  </picture>
+</p>
