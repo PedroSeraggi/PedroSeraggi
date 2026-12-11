@@ -21,15 +21,23 @@
 Construo aplicações web de ponta a ponta: back-end, banco de dados, interface e publicação em servidor próprio.
 Gosto de transformar processos manuais do dia a dia em ferramentas simples e confiáveis.
 
+### Portfólio
+
+<p align="center">
+  <a href="https://pedro.seraggi.com/">
+    <img src="https://img.shields.io/badge/Ver_portf%C3%B3lio_completo-pedro.seraggi.com-58A6FF?style=for-the-badge&labelColor=161B22" alt="Ver portfólio completo">
+  </a>
+</p>
+
 ### Em destaque
 
-**Plantão** · sistema web para escala de plantões e chamada diária de equipes de enfermagem, em uso em produção.
-Flask, SQLite, Docker e deploy em VPS. [plantao.seraggi.com.br](https://plantao.seraggi.com.br)
+**Plantão** · sistema web para escala de plantões e chamada diária de equipes de enfermagem, em uso em produção. Flask, SQLite, Docker e deploy em VPS.
 
 | Projeto | Descrição | Stack |
 | --- | --- | --- |
 | [Orquestra](https://github.com/PedroSeraggi/Orquestra) | Monte equipes de agentes de IA num fluxograma visual: um diretor planeja, executores trabalham e um juiz avalia até atingir a meta | Python, Claude Code |
 | [Mesa](https://github.com/PedroSeraggi/Mesa) | Mesa de Commander (Magic) com as regras do XMage, com instalador para Windows, partidas online e bots | Python, Java, HTML |
+| [Vagbot](https://github.com/PedroSeraggi/Vagbot) | Robô que busca vagas júnior de TI em APIs públicas (Gupy, Solides, InHire, LinkedIn) e envia as novas no Telegram | Python |
 | [Steam Trophy Tracker](https://github.com/PedroSeraggi/Tracker-achivements) | Acompanhe suas conquistas da Steam com login oficial via Steam OpenID | Node.js, JavaScript |
 
 ### Tecnologias
